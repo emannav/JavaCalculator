@@ -50,6 +50,14 @@ class TestStack {
     cs.push(new Entry(numberType));
     assertEquals(cs.pop().getValue(), 7, "Pushing a seven then popping, should return 7.");
     assertEquals(cs.size(), 0, "Pushing a value then popping it should empty the stack.");
+  }
+
+  // Test 12 - added after first submission to separate mixed tests
+  @Test
+  void testPushPopPop() throws BadTypeException, EmptyStackException {
+    cs.push(new Entry(numberType));
+    assertEquals(cs.pop().getValue(), 7, "Pushing a seven then popping, should return 7.");
+    assertEquals(cs.size(), 0, "Pushing a value then popping it should empty the stack.");
     assertThrows(EmptyStackException.class, () -> cs.pop(),
         "Push, pop, pop should throw ad exception.");
   }
@@ -80,25 +88,24 @@ class TestStack {
   // Test 11
   @Test
   void testExtensivePushAndPop() throws BadTypeException, EmptyStackException {
-    Stack larger = new Stack();
 
     // pushes a 1000 values onto stack
     for (int i = 1; i <= 1000; i++) {
-      larger.push(new Entry((float) i));
+      cs.push(new Entry((float) i));
     }
-    assertEquals(larger.size(), 1000);
-    assertEquals(larger.top().getValue(), 1000);
+    assertEquals(cs.size(), 1000);
+    assertEquals(cs.top().getValue(), 1000);
 
     // pops 999 values from stack
     for (int i = 1; i <= 999; i++) {
-      larger.pop();
+      cs.pop();
     }
-    assertEquals(larger.size(), 1);
-    assertEquals(larger.top().getValue(), 1);
+    assertEquals(cs.size(), 1);
+    assertEquals(cs.top().getValue(), 1);
 
     // attempts to pop after emptying stack
-    larger.pop();
-    assertThrows(EmptyStackException.class, () -> larger.pop());
+    cs.pop();
+    assertThrows(EmptyStackException.class, () -> cs.pop());
   }
 
 }
