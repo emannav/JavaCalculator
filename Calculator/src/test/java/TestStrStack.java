@@ -3,7 +3,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import application.BadTypeException;
 import application.EmptyStackException;
-import application.NumStack;
+import application.StrStack;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -39,7 +39,7 @@ class TestStrStack {
   @Test
   void testPushThenPop() throws BadTypeException, EmptyStackException {
     newStr.push("Hello");
-    assertEquals(newStr.pop().getValue(), "Hello", "Push then pop should return pushed value.");
+    assertEquals(newStr.pop().getString(), "Hello", "Push then pop should return pushed value.");
   }
   
   //Test 6
@@ -60,7 +60,7 @@ class TestStrStack {
   @Test
   void testTop() throws BadTypeException, EmptyStackException {
     newStr.push("xyz");
-    assertEquals(newStr.top().getValue(), "xyz", "Cannot get top from empty stack.");
+    assertEquals(newStr.top().getString(), "xyz", "Cannot get top from empty stack.");
     assertEquals(newStr.size(), 1, "Top should not change size of stack.");
   }
 

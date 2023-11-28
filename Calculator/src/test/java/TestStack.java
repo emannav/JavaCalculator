@@ -33,8 +33,22 @@ class TestStack {
   // Test 4 - before ArrayList implementation.
   // Test 9 - changed push data to Entry(float)
   @Test
-  void testPush() {
+  void testPushFloat() {
     cs.push(new Entry(numberType));
+    assertEquals(cs.size(), 1, "Test that push increases the size of stack.");
+  }
+
+  // Test 13 - added after first submission; string type was not previously tested.
+  @Test
+  void testPushStr() {
+    cs.push(new Entry(stringType));
+    assertEquals(cs.size(), 1, "Test that push increases the size of stack.");
+  }
+
+  // Test 14 - added after first submission; symbol type was not previously tested.
+  @Test
+  void testPushSymbol() {
+    cs.push(new Entry(symbolType));
     assertEquals(cs.size(), 1, "Test that push increases the size of stack.");
   }
 
@@ -46,10 +60,24 @@ class TestStack {
 
   // Test 6
   @Test
-  void testPushThenPop() throws EmptyStackException, BadTypeException {
+  void testPushThenPopFloat() throws EmptyStackException, BadTypeException {
     cs.push(new Entry(numberType));
     assertEquals(cs.pop().getValue(), 7, "Pushing a seven then popping, should return 7.");
     assertEquals(cs.size(), 0, "Pushing a value then popping it should empty the stack.");
+  }
+  
+  //Test 14 - added after first submission
+  @Test
+  void testPushThenPopString() throws BadTypeException, EmptyStackException {
+    cs.push(new Entry(stringType));
+    assertEquals(cs.pop().getString(), "Example", "Popping should return data from the stack.");
+  }
+  
+  //Test 15 - added after first submission
+  @Test
+  void testPushThenPopSymbol() throws BadTypeException, EmptyStackException {
+    cs.push(new Entry(symbolType));
+    assertEquals(cs.pop().getSymbol(), Symbol.PLUS, "Popping should return correct data.");
   }
 
   // Test 12 - added after first submission to separate mixed tests
