@@ -19,7 +19,7 @@ class TestStrStack {
   //Test 2
   @Test
   void testSize() {
-    assertEquals(newStr.size(), 0, "Test a new numStack has size 0.");
+    assertEquals(newStr.size(), 0, "Test a new strStack has size 0.");
   }
   
   //Test 3
