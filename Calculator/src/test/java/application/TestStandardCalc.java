@@ -51,4 +51,5 @@ class TestStandardCalc {
     assertEquals(stc.evaluate("( 3 * 4 ) - ( 7 + 3 )", true), 2, "expression returns incorrect.");
   }
 
+  // TESTING AND IMPLEMENTATION OF PRECEDENCE/BODMAS CALCULATIONS PENDING...
 }
