@@ -29,4 +29,24 @@ public enum Symbol {
   public String toString() {
     return symbol;
   }
+
+  public String getValue() {
+    return symbol;
+  }
+
+  /**
+   * Checks if a string value same as the parameter is a Symbol.
+   * 
+   * @param string value to be searched
+   * @return whether or not the value exists
+   */
+  public static boolean findValue(String string) {
+    for (Symbol sym : values()) {
+      if (sym.getValue().equals(string)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
 }

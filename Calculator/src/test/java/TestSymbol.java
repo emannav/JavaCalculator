@@ -18,5 +18,11 @@ class TestSymbol {
     assertEquals(Symbol.MINUS.toString(), "-", "MINUS.toString must return -");
     assertEquals(Symbol.INVALID.toString(), "Invalid", "INVALID.toString must return Invalid");
   }
+  
+  // Test 2 - added during RevPolishCalc implementation.
+  @Test
+  void testSymbolGetValueTrue() {
+    assertEquals(Symbol.findValue("+"), true, "Value exists in symbol.");
+  }
 
 }
