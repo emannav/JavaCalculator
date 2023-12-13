@@ -70,4 +70,10 @@ class TestRevPolishCalc {
   void testMixedCalculations() throws InvalidExpression, BadTypeException, EmptyStackException {
     assertEquals(rpn.evaluate("2 4 3 13 - + / 3 *", false), -1, "expression returns incorrect.");
   }
+
+  // Test 11
+  @Test
+  void testExtraWhitespaces() throws InvalidExpression, BadTypeException, EmptyStackException {
+    assertEquals(rpn.evaluate("   5 7 +   ", false), 12, "expression returns incorrect result.");
+  }
 }
