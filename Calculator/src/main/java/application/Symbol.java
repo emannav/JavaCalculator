@@ -41,6 +41,8 @@ public enum Symbol {
    * @return whether or not the value exists
    */
   public static boolean findValue(String string) {
+    
+    //iterates through the Symbol String values
     for (Symbol sym : values()) {
       if (sym.getValue().equals(string)) {
         return true;

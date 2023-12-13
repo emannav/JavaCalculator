@@ -19,5 +19,6 @@ public interface Calculator {
    * @throws EmptyStackException when stack used to store values is empty
    * @throws BadTypeException when wrong data types are used
    */
-  public float evaluate(String expression, Boolean infix) throws InvalidExpression, BadTypeException, EmptyStackException;
+  public float evaluate(String expression, Boolean infix)
+      throws InvalidExpression, BadTypeException, EmptyStackException;
 }
