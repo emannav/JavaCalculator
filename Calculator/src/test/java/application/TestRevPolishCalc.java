@@ -1,10 +1,7 @@
 package application;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import application.BadTypeException;
-import application.EmptyStackException;
-import application.InvalidExpression;
-import application.RevPolishCalc;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

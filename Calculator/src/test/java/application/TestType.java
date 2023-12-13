@@ -1,9 +1,7 @@
 package application;
 
-
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import application.Type;
 import org.junit.jupiter.api.Test;
 
 class TestType {
