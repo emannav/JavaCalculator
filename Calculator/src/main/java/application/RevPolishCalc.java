@@ -9,7 +9,6 @@ import java.util.Scanner;
  */
 public class RevPolishCalc implements Calculator {
 
-
   /**
    * Evaluates postfix/reverse polish calculation.
    *
