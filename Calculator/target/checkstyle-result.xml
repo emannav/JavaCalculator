@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <checkstyle version="10.9.3">
 <file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\Calculator.java">
-<error line="22" severity="warning" message="Line is longer than 100 characters (found 122)." source="com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck"/>
 </file>
 <file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\RevPolishCalc.java">
-<error line="5" column="1" severity="warning" message="Missing a Javadoc comment." source="com.puppycrawl.tools.checkstyle.checks.javadoc.MissingJavadocTypeCheck"/>
+</file>
+<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\StandardCalc.java">
+</file>
+<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\Symbol.java">
 </file>
 </checkstyle>
