@@ -9,7 +9,6 @@ import java.util.Scanner;
  */
 public class RevPolishCalc implements Calculator {
 
-
   /**
    * Evaluates postfix/reverse polish calculation.
    *
@@ -24,9 +23,11 @@ public class RevPolishCalc implements Calculator {
   public float evaluate(String expression, Boolean infix)
       throws InvalidExpression, BadTypeException, EmptyStackException {
     NumStack numbers = new NumStack();
-    Scanner scanner = new Scanner(expression);
     float result = 0;
     String tempString;
+
+    expression = expression.trim();
+    Scanner scanner = new Scanner(expression);
 
     // delimiter allows scanner to separate the string expression by the spaces
     scanner.useDelimiter(" ");
@@ -42,7 +43,7 @@ public class RevPolishCalc implements Calculator {
       tempString = scanner.next();
 
       // if value is not a symbol, assume it is numeric and push to NumStack object
-      if (!Symbol.findValue(tempString)) {
+      if (Symbol.findValue(tempString) == null) {
         numbers.push(Float.parseFloat(tempString));
 
         // else carry out calculation according to the operator
@@ -68,7 +69,7 @@ public class RevPolishCalc implements Calculator {
             scanner.close();
             return result;
         }
-        
+
         // pushes result to stack
         // in case there is further calculation after first operator is done computing
         numbers.push(result);

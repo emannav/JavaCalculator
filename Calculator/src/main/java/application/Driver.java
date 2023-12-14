@@ -9,18 +9,18 @@ public class Driver {
    * The entry point for the calculator.
    * 
    * @param args ignored - could be used to choose which view to load in future?
+   * @throws InvalidExpression when the expression cannot be evaluated
+   * @throws EmptyStackException when stack used to store values is empty
+   * @throws BadTypeException when wrong data types are used
    */
-  public static void main(String[] args) {
-    ViewInterface view = new AsciiView();
+  public static void main(String[] args) 
+      throws InvalidExpression, BadTypeException, EmptyStackException {
+    ViewInterface view = new CalcView();
 
     CalcModel model = new CalcModel();
-    System.out.println("hello");
 
-    // Decide which view to build.
-    if (System.console() == null) {
-      System.out.println("hello");
-      view = CalcView.getInstance();
-    }
+    view = CalcView.getInstance();
+    
     new CalcController(model, view);
     // All ready so begin the interface.
     view.startView();

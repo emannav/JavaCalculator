@@ -1,9 +1,7 @@
+package application;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import application.BadTypeException;
-import application.EmptyStackException;
-import application.InvalidExpression;
-import application.RevPolishCalc;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
@@ -71,5 +69,11 @@ class TestRevPolishCalc {
   @Test
   void testMixedCalculations() throws InvalidExpression, BadTypeException, EmptyStackException {
     assertEquals(rpn.evaluate("2 4 3 13 - + / 3 *", false), -1, "expression returns incorrect.");
+  }
+
+  // Test 11
+  @Test
+  void testExtraWhitespaces() throws InvalidExpression, BadTypeException, EmptyStackException {
+    assertEquals(rpn.evaluate("   5 7 +   ", false), 12, "expression returns incorrect result.");
   }
 }

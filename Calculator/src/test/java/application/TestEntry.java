@@ -1,12 +1,9 @@
+package application;
 
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import application.BadTypeException;
-import application.Entry;
-import application.Symbol;
-import application.Type;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

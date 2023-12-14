@@ -1,8 +1,7 @@
-
+package application;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import application.Symbol;
 import org.junit.jupiter.api.Test;
 
 class TestSymbol {
@@ -21,8 +20,8 @@ class TestSymbol {
   
   // Test 2 - added during RevPolishCalc implementation.
   @Test
-  void testSymbolGetValueTrue() {
-    assertEquals(Symbol.findValue("+"), true, "Value exists in symbol.");
+  void testSymbolFindValueTrue() {
+    assertEquals(Symbol.findValue("+"), Symbol.PLUS, "Value exists in symbol.");
   }
 
 }
