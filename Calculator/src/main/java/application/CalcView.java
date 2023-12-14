@@ -36,7 +36,6 @@ public class CalcView extends Application implements ViewInterface {
   // accessing user data in the UI
   // These methods build the Observer/Observable pattern
 
-
   @Override
   public void addCalculateObserver(Runnable f) {
     calcButton.setOnAction(event -> f.run());

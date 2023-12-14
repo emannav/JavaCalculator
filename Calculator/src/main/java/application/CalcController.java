@@ -7,10 +7,37 @@ package application;
 public class CalcController {
   private CalcModel myModel;
   private ViewInterface myView;
+  private boolean isInfix;
 
-  private void handleCalculation() {}
+  void handleCalculation() throws InvalidExpression, BadTypeException, EmptyStackException {
+    myView.setAnswer("" + myModel.evaluate(myView.getExpression(), isInfix));
+  }
 
-  private void handleTypeChange() {}
+  private void handleTypeChange(OpType op) {
+    if (op == OpType.REV_POLISH) {
+      isInfix = false;
+    } else {
+      isInfix = true;
+    }
+  }
 
-  CalcController(CalcModel model, ViewInterface view) {}
+  CalcController(CalcModel model, ViewInterface view) {
+    myModel = model;
+    myView = view;
+    view.addTypeObserver(this::handleTypeChange);
+    view.addCalculateObserver(() -> {
+      try {
+        handleCalculation();
+      } catch (InvalidExpression e) {
+        // TODO Auto-generated catch block
+        e.printStackTrace();
+      } catch (BadTypeException e) {
+        // TODO Auto-generated catch block
+        e.printStackTrace();
+      } catch (EmptyStackException e) {
+        // TODO Auto-generated catch block
+        e.printStackTrace();
+      }
+    });
+  }
 }
