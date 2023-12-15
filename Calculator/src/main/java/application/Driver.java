@@ -13,15 +13,17 @@ public class Driver {
    * @throws EmptyStackException when stack used to store values is empty
    * @throws BadTypeException when wrong data types are used
    */
-  public static void main(String[] args) 
+  public static void main(String[] args)
       throws InvalidExpression, BadTypeException, EmptyStackException {
     ViewInterface view = new CalcView();
 
     CalcModel model = new CalcModel();
 
     view = CalcView.getInstance();
-    
+
+    // Initialises Controller
     new CalcController(model, view);
+
     // All ready so begin the interface.
     view.startView();
   }

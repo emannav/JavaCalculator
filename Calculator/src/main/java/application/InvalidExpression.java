@@ -6,4 +6,9 @@ package application;
 
 public class InvalidExpression extends Exception {
 
+  /**
+   * Assigns default serialID.
+   */
+  private static final long serialVersionUID = 1L;
+
 }

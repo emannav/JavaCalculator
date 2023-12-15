@@ -1,17 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <checkstyle version="10.9.3">
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\CalcController.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\CalcModel.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\CalcView.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\Driver.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\RevPolishCalc.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\StandardCalc.java">
-</file>
-<file name="C:\Users\emann\Desktop\Git\CS2800\Calculator\src\main\java\application\Symbol.java">
-</file>
 </checkstyle>
